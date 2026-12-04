@@ -1,7 +1,22 @@
+# Maven / Java build artifacts
 target/
+*.jar
 *.class
+*.log
+
+# Python virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets & local volumes
+.env
+influxdb-data/
+grafana-data/
+
+# IDEs & OS
 .idea/
 *.iml
 .vscode/
-*.log
 .DS_Store
+cp.txt
